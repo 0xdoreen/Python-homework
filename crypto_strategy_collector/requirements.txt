@@ -1,0 +1,4 @@
+playwright
+openai
+schedule
+python-dotenv
